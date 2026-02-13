@@ -1,6 +1,6 @@
 # RTTL-Player-Cardputer-ADV
 
-> A little RTTL Playerfor the Cardputer ADV
+> A little RTTL Player for the Cardputer ADV
 
 ## ℹ️ Project Information
 
